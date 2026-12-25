@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects and downloads by jacksonhcnz.">
+
+  <title>My Projects</title>
+
+  <!-- All colors, fonts and layout are in this file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Keeps the project list up to date -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- ========== PAGE HEADER ========== -->
+  <header class="page-header">
+    <h1>My Projects</h1>
+    <p>Things I've built, free to download.</p>
+  </header>
+
+
+  <!-- ========== PROJECTS ==========
+       script.js replaces this list with every repository
+       that has a release, so new projects appear by themselves.
+
+       The projects below are a backup. Visitors see them
+       only while the list loads or if GitHub can't be reached.
+  -->
+  <main id="project-list">
+
+    <article class="project">
+      <div class="project-info">
+        <h2>nightwire</h2>
+        <p>Nightwire is a 2D stealth game for the 3DS in which you play Juno, a night-shift electrician who recovers stolen inventions by sneaking through guarded buildings on the top screen while hacking and rewiring them by touch on the bottom.</p>
+      </div>
+
+      <div class="project-links">
+        <a class="release-button" href="https://github.com/jacksonhcnz/nightwire/releases/latest">Latest release<span class="screen-reader-only"> of nightwire</span></a>
+        <a href="https://github.com/jacksonhcnz/nightwire">View code<span class="screen-reader-only"> for nightwire</span></a>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-info">
+        <h2>animalmechcombatgame</h2>
+        <p>Animal mech combat game.</p>
+      </div>
+
+      <div class="project-links">
+        <a class="release-button" href="https://github.com/jacksonhcnz/animalmechcombatgame/releases/latest">Latest release<span class="screen-reader-only"> of animalmechcombatgame</span></a>
+        <a href="https://github.com/jacksonhcnz/animalmechcombatgame">View code<span class="screen-reader-only"> for animalmechcombatgame</span></a>
+      </div>
+    </article>
+
+  </main>
+
+
+  <!-- ========== PROJECT LAYOUT ==========
+       script.js copies this once for each project and fills it in.
+       It is not visible on the page itself.
+  -->
+  <template id="project-template">
+    <article class="project">
+      <div class="project-info">
+        <h2></h2>
+        <p></p>
+      </div>
+
+      <div class="project-links">
+        <a class="release-button">Latest release<span class="screen-reader-only"> of <span class="project-name"></span></span></a>
+        <a class="code-link">View code<span class="screen-reader-only"> for <span class="project-name"></span></span></a>
+      </div>
+    </article>
+  </template>
+
+
+  <!-- ========== PAGE FOOTER ========== -->
+  <footer class="page-footer">
+    <p>See everything on <a href="https://github.com/jacksonhcnz">my GitHub profile</a>.</p>
+  </footer>
+
+</body>
+
+</html>

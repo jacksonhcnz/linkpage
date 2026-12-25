@@ -1,0 +1,192 @@
+/* ==================================================
+   COLORS
+   Change these to restyle the whole site.
+   ================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  --background: #f6f8f7;
+  --text: #17211e;
+  --quiet-text: #53625d;
+  --line: #cbd5d1;
+  --accent: #0b6650;
+  --accent-hover: #084c3c;
+  --button-text: #ffffff;
+}
+
+/* Used automatically when the visitor's device is in dark mode */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121917;
+    --text: #e8efec;
+    --quiet-text: #a0b0aa;
+    --line: #34423d;
+    --accent: #6fd3b5;
+    --accent-hover: #97e3cb;
+    --button-text: #10201b;
+  }
+}
+
+
+/* ==================================================
+   WHOLE PAGE
+   ================================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 24px;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* Outline shown when moving through links with the keyboard */
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+
+/* ==================================================
+   HEADER
+   ================================================== */
+
+.page-header {
+  margin-bottom: 48px;
+}
+
+.page-header h1 {
+  margin: 0 0 8px;
+  font-size: 2.75rem;
+  line-height: 1.1;
+}
+
+.page-header p {
+  margin: 0;
+  color: var(--quiet-text);
+  font-size: 1.2rem;
+}
+
+
+/* ==================================================
+   PROJECTS
+   ================================================== */
+
+.project {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.project-info {
+  flex: 1;
+}
+
+.project h2 {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.project p {
+  margin: 0;
+}
+
+.project-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.release-button {
+  padding: 10px 24px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--button-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.release-button:hover {
+  background: var(--accent-hover);
+  color: var(--button-text);
+}
+
+
+/* ==================================================
+   FOOTER
+   ================================================== */
+
+.page-footer {
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+  color: var(--quiet-text);
+}
+
+.page-footer p {
+  margin: 0;
+}
+
+
+/* ==================================================
+   SCREEN READERS
+   Hides extra link text visually, but still reads it aloud.
+   ================================================== */
+
+.screen-reader-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+
+/* ==================================================
+   PHONES
+   Stacks the buttons under each description.
+   ================================================== */
+
+@media (max-width: 600px) {
+  body {
+    padding: 40px 20px;
+  }
+
+  .page-header h1 {
+    font-size: 2.25rem;
+  }
+
+  .project {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .project-links {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
